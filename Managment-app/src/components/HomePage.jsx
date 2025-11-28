@@ -19,7 +19,6 @@ export default function HomePage({ user, onLogout }) {
 
         <div className="central-actions">
           <Link className="central-card" to="/students">View Students</Link>
-          <Link className="central-card" to="/add-student">Add New Student</Link>
         </div>
       </header>
     </div>

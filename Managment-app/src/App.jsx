@@ -1,10 +1,15 @@
-import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
-import Login from './components/login';
-import HomePage from './components/HomePage';
-import StudentsList from './components/StudentsList';
-// import AddStudent from './components/AddStudent';
-// import EditStudent from './components/EditStudent';
-import React, { useState, useEffect } from 'react';
+import {
+  BrowserRouter as Router,
+  Routes,
+  Route,
+  Navigate,
+} from "react-router-dom";
+import React, { useState, useEffect } from "react";
+
+import Login from "./components/login";
+import HomePage from "./components/HomePage";
+import StudentsList from "./components/StudentsList";
+import StudentForm from "./components/StudentForm"; // <- Single form for add/edit
 
 export default function App() {
   const [user, setUser] = useState(null);
@@ -28,19 +33,31 @@ export default function App() {
   return (
     <Router>
       <Routes>
-        {/* Login */}
+        {/* Login Page */}
         <Route
           path="/"
-          element={!user ? <Login onLoginSuccess={handleLoginSuccess} /> : <Navigate to="/home" />}
+          element={
+            !user ? (
+              <Login onLoginSuccess={handleLoginSuccess} />
+            ) : (
+              <Navigate to="/home" />
+            )
+          }
         />
 
         {/* Home Dashboard */}
         <Route
           path="/home"
-          element={user ? <HomePage user={user} onLogout={handleLogout} /> : <Navigate to="/" />}
+          element={
+            user ? (
+              <HomePage user={user} onLogout={handleLogout} />
+            ) : (
+              <Navigate to="/" />
+            )
+          }
         />
 
-        {/* View Students */}
+        {/* Students List */}
         <Route
           path="/students"
           element={user ? <StudentsList /> : <Navigate to="/" />}
@@ -49,20 +66,17 @@ export default function App() {
         {/* Add Student */}
         <Route
           path="/add-student"
-          element={user ? <AddStudent /> : <Navigate to="/" />}
+          element={user ? <StudentForm /> : <Navigate to="/" />}
         />
 
         {/* Edit Student */}
         <Route
           path="/edit-student/:id"
-          element={user ? <EditStudent /> : <Navigate to="/" />}
+          element={user ? <StudentForm /> : <Navigate to="/" />}
         />
 
-        {/* Catch-all: redirect unknown routes to home or login */}
-        <Route
-          path="*"
-          element={<Navigate to={user ? "/home" : "/"} />}
-        />
+        {/* Fallback: Redirect unknown routes */}
+        <Route path="*" element={<Navigate to={user ? "/home" : "/"} />} />
       </Routes>
     </Router>
   );

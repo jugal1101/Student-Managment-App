@@ -1,7 +1,12 @@
 .students-container {
-  padding: 40px;
-  max-width: 1000px;
-  margin: auto;
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 30px;
+   background: linear-gradient(135deg, #101011, #3a393b);
+  /* background: rgba(255, 255, 255, 0.05); */
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
   color: #fff;
 }
 
@@ -9,47 +14,103 @@
   text-align: center;
   font-size: 32px;
   margin-bottom: 20px;
+  font-weight: 700;
+  color: #c7c6c6;
 }
 
+.btn.add-btn {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 10px 20px;
+  font-weight: 600;
+  border-radius: 10px;
+  background: #28a745;
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn.add-btn:hover {
+  transform: scale(1.05);
+  background: #3ac25c;
+}
+
+/* Table styling */
 .students-table {
   width: 100%;
   border-collapse: collapse;
-  margin-top: 20px;
-  background: rgba(255,255,255,0.05);
+  margin-top: 10px;
+  background: rgba(255, 255, 255, 0.05);
   backdrop-filter: blur(10px);
-  border-radius: 10px;
+  border-radius: 15px;
   overflow: hidden;
-  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
 }
 
 .students-table th,
 .students-table td {
   padding: 12px 15px;
   text-align: left;
+  color: #d5d4d4;
 }
 
 .students-table th {
-  background: rgba(255,255,255,0.2);
+  background: rgba(255, 255, 255, 0.15);
+  font-weight: 600;
+}
+
+.students-table tr {
+  transition: 0.3s;
 }
 
 .students-table tr:hover {
-  background: rgba(255,255,255,0.1);
+  background: rgba(255, 255, 255, 0.1);
+  transform: scale(1.01);
 }
 
-.btn {
+/* Buttons inside table */
+.btn.edit-btn,
+.btn.delete-btn {
   padding: 6px 12px;
   margin: 2px;
   border: none;
   border-radius: 6px;
-  cursor: pointer;
   font-weight: 600;
+  cursor: pointer;
   transition: 0.3s;
 }
 
-.add-btn { background: #28a745; color: #fff; }
-.edit-btn { background: #ffc107; color: #333; }
-.delete-btn { background: #dc3545; color: #fff; }
+.btn.edit-btn {
+  background: #68f076;
+  color: #333;
+  margin-bottom: 20px;
+}
 
-.add-btn:hover { transform: scale(1.05); }
-.edit-btn:hover { transform: scale(1.05); }
-.delete-btn:hover { transform: scale(1.05); }
+.btn.edit-btn:hover {
+  background: #39ff4d;
+  transform: scale(1.05);
+}
+
+.btn.delete-btn {
+  background: #dc3545;
+  color: #fff;
+}
+
+.btn.delete-btn:hover {
+  background: #e55361;
+  transform: scale(1.05);
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 768px) {
+  .students-table th,
+  .students-table td {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .btn.add-btn {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+}

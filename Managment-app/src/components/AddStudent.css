@@ -1,0 +1,99 @@
+@import "tailwindcss";/* --------------------------------------------------
+   FORM CONTAINER (SAME THEME AS STUDENTS LIST)
+-------------------------------------------------- */
+.student-form-container {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 30px;
+  background: linear-gradient(135deg, #101011, #3a393b);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  color: #fff;
+}
+
+/* Heading */
+.student-form-container h2 {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 20px;
+  font-weight: 700;
+  color: #c7c6c6;
+}
+
+/* --------------------------------------------------
+   FORM STYLING
+-------------------------------------------------- */
+.student-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Input Labels */
+.student-form label {
+  display: flex;
+  flex-direction: column;
+  font-weight: 600;
+  color: #e0dfdf;
+  font-size: 15px;
+}
+
+/* Input and Select fields */
+.student-form input,
+.student-form select {
+  padding: 12px;
+  margin-top: 5px;
+  background: rgba(255, 255, 255, 0.08);
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  font-size: 15px;
+  outline: none;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+}
+
+.student-form input:focus,
+.student-form select:focus {
+  background: rgba(255, 255, 255, 0.15);
+  transform: scale(1.02);
+}
+
+/* --------------------------------------------------
+   SUBMIT BUTTON
+-------------------------------------------------- */
+.btn.save-btn {
+  padding: 12px;
+  background: #28a745;
+  color: #fff;
+  border-radius: 10px;
+  border: none;
+  font-weight: 700;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn.save-btn:hover {
+  background: #3ac25c;
+  transform: scale(1.05);
+}
+
+/* --------------------------------------------------
+   RESPONSIVE
+-------------------------------------------------- */
+@media (max-width: 768px) {
+  .student-form-container {
+    padding: 20px;
+  }
+
+  .student-form-container h2 {
+    font-size: 26px;
+  }
+
+  .student-form input,
+  .student-form select {
+    font-size: 14px;
+  }
+}
