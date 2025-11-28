@@ -1,4 +1,4 @@
-#🎓 Student Management System
+# 🎓 Student Management System
 A React JS Project with CRUD, Authentication, Redux, and JSON Server
 ## 📌 Project Overview
 
