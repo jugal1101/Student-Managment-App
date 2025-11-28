@@ -1,0 +1,58 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Amit Sharma",
+      "roll": 101,
+      "class": "10",
+      "age": 15,
+      "address": "Mumbai",
+      "gender": "Male"
+    },
+    {
+      "id": 2,
+      "name": "Priya Patel",
+      "roll": 102,
+      "class": "9",
+      "age": 14,
+      "address": "Ahmedabad",
+      "gender": "Female"
+    },
+    {
+      "id": 3,
+      "name": "Rohan Verma",
+      "roll": 103,
+      "class": "10",
+      "age": 16,
+      "address": "Delhi",
+      "gender": "Male"
+    },
+    {
+      "id": 4,
+      "name": "Sneha Singh",
+      "roll": 104,
+      "class": "8",
+      "age": 13,
+      "address": "Pune",
+      "gender": "Female"
+    },
+    {
+      "id": 5,
+      "name": "Jay Mehta",
+      "roll": 105,
+      "class": "9",
+      "age": 14,
+      "address": "Surat",
+      "gender": "Male"
+    }
+  ],
+
+  "users": [
+    {
+      "id": 1,
+      "email": "admin@gmail.com",
+      "password": "1234",
+      "role": "admin"
+    }
+  ]
+}
