@@ -1,16 +1,148 @@
-# React + Vite
+#🎓 Student Management System
+A React JS Project with CRUD, Authentication, Redux, and JSON Server
+## 📌 Project Overview
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The Student Management System is a web-based application built using React JS, designed to manage student records efficiently.
+The app supports full CRUD operations, authentication, sorting, filtering, and responsive UI. It uses Redux Toolkit for state management and JSON Server as a mock backend.
 
-Currently, two official plugins are available:
+This project is created as part of the React Practical Exam.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+###🧩 Student CRUD Operations
 
-## React Compiler
+Add new student
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+View list of all students
 
-## Expanding the ESLint configuration
+Update student details
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Delete student records
+
+View individual student profile
+
+## 🔐 User Authentication
+
+Login system using /users endpoint
+
+Stores user session in localStorage
+
+Protected routes using a PrivateRoute component
+
+Only authenticated users can:
+
+Add Students
+
+Edit Students
+
+Delete Students
+## 🎨 UI / UX
+
+Clean and responsive UI
+
+Built using Bootstrap
+
+User-friendly forms
+
+Navigation menu using a Navbar
+
+## 📁 Folder Structure
+src/
+ ├── components/
+ │   ├── Navbar.jsx
+ │   ├── Login.jsx
+ │   ├── StudentList.jsx
+ │   ├── StudentForm.jsx
+ │   ├── StudentDetails.jsx
+ │   ├── PrivateRoute.jsx
+ │
+ ├── redux/
+ │   ├── store.js
+ │   ├── Slices/
+ │       ├── AuthSlice.js
+ │       ├── StudentSlice.js
+ │
+ ├── App.js
+ ├── index.js
+
+## 🛠️ Tech Stack
+
+React JS
+
+React Router DOM
+
+Redux Toolkit
+
+Redux Thunk
+
+Bootstrap 5
+fetch
+JSON Server
+
+## 🔧 Installation & Setup
+1️⃣ Clone the Repository
+git clone https://github.com/yourusername/student-management-system.git
+cd student-management-system
+
+2️⃣ Install Dependencies
+npm install
+
+3️⃣ Setup JSON Server
+
+Create a db.json file in the root:
+
+{
+  "students": [],
+  "users": [
+    {
+      "id": 1,
+      "email": "admin@gmail.com",
+      "password": "123456",
+      "name": "Admin User"
+    }
+  ]
+}
+
+
+Start the JSON Server:
+
+npx json-server --watch db.json --port 3000
+
+4️⃣ Start the React App
+npm start
+
+## 🔐 Authentication Logic
+
+Login is verified using JSON Server by matching email and password:
+
+GET http://localhost:3000/users?email=YOUR_EMAIL&password=YOUR_PASSWORD
+
+
+If a user is found → Login successful
+Else → Show login error
+
+User data is stored in localStorage for session management.
+
+## 📌 Modules Summary
+👥 Student Management
+
+Add students
+
+Update student details
+
+Delete student records
+
+View student profile
+
+List all students from /students endpoint
+
+## 🔒 Private Routes
+
+Only logged-in users can:
+
+Add Students
+
+Edit Students
+
+Delete Students
+
+## 📸 video
